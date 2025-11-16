@@ -9,7 +9,11 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.josedaza.proyecto",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "web": {
       "bundler": "metro",
@@ -29,6 +33,9 @@
       "eas": {
         "projectId": "8a4db81b-e7a1-44b9-9012-fccf64d3b947"
       }
+    },
+    "android": {
+      "package": "com.josedaza.proyecto"
     }
   }
 }
